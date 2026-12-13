@@ -1,0 +1,33 @@
+import json,pathlib
+root=pathlib.Path(__file__).resolve().parents[1]
+# A registry, not a claim that every link has a working API.
+rows=[]
+def add(name,url,mode,note): rows.append(dict(name=name,url=url,mode=mode,note=note))
+add('Agenda Cultural de Catalunya','https://datos.gob.es/es/catalogo/a09002970-agenda-cultural-de-catalunya-metadatos-cultural-la-localitzacions','Adapter implemented; live untested','Socrata dataset rhpv-yr4f; open data. Field aliases need live verification. Attribution required.')
+add('Barcelona Open Data','https://opendata-ajuntament.barcelona.cat/data/dataset/agenda-diaria','Adapter implemented; live untested','CKAN catalogue and JSON distribution if available. Schema must be verified; errors logged.')
+add('Madrid Open Data','https://datos.madrid.es/dataset/300107-0-agenda-actividades-eventos','Adapter implemented; live untested','Official JSON distribution. Attribution required.')
+add('Kulturklik Euskadi','https://opendata.euskadi.eus/catalogo/-/kulturklik-agenda-cultural/','Adapter implemented; live untested','Official GeoJSON; field names need live verification.')
+add('Ticketmaster Discovery','https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/','Adapter implemented; key required','ES/PT, 5000 calls/day documented; respect API terms and attribution; no seat inventory claim.')
+add('Spain.info','https://www.spain.info/es/agenda/','Editorial source','Official tourism dates; no automated reuse permission established for this website.')
+add('Barcelona Turisme','https://www.barcelonaturisme.com/','Discovery only','Public agenda; API not verified.')
+add('Cultura Popular Barcelona','https://www.barcelona.cat/culturapopular/','Discovery only','Fiestas, correfocs, castellers; public API not verified.')
+add('Vibra','https://cultura.gencat.cat/ca/apps_departament/appcultura/','Discovery only','Underlying agenda open data already covered.')
+add('Eventbrite','https://www.eventbrite.com/platform/new/api','Restricted / evaluate','API exists; general cross-organizer event search not established; no adapter.')
+add('Fever','https://feverup.com/','Discovery only','Public bulk reuse API not verified.')
+add('DICE','https://dice.fm/','Discovery only','Partner access may be required; no public ingestion permission verified.')
+add('Resident Advisor','https://ra.co/','Discovery only','No authorized public bulk feed verified.')
+add('Shotgun','https://shotgun.live/','Discovery only','No public ingestion permission verified.')
+add('Bandsintown','https://help.artists.bandsintown.com/en/articles/7053475-what-is-the-bandsintown-api','Restricted / evaluate','Artist-specific API keys unless separately authorized.')
+add('Songkick','https://www.songkick.com/developer','Restricted / evaluate','Commercial/partner eligibility to verify before integration.')
+add('Meetup','https://www.meetup.com/','Restricted / evaluate','API access conditions to verify before integration.')
+add('Time Out Barcelona','https://www.timeout.es/barcelona/es','Discovery only','Editorial calendar; no automated rights verified.')
+add('MapaPlanes','https://mapaplanes.com/','Candidate / unverified','User-requested source; domain and integration not verified.')
+add('VisitPortugal','https://www.visitportugal.com/','Editorial source','Official dates; no automated collection permission established.')
+add('Primavera Sound','https://www.primaverasound.com/en/es','Editorial source','Organizer dates; monitor manually until authorized feed.')
+add('Sónar','https://sonar.es/en/tickets','Editorial source','Organizer dates; monitor manually until authorized feed.')
+add('Bilbao BBK Live','https://bilbaobbklive.com/en/tickets-2/','Editorial source','Organizer dates; monitor manually until authorized feed.')
+add('Portal nacional de datos abiertos','https://datos.gob.es/','Discovery only','Find municipal and regional licensed datasets.')
+# Candidate directories, not verified feeds; the user can explore them directly.
+for name,url in [('Andalucía','https://www.andalucia.org/'),('Aragón','https://www.turismodearagon.com/'),('Asturias','https://www.turismoasturias.es/'),('Illes Balears','https://www.illesbalears.travel/'),('Canarias','https://www.holaislascanarias.com/'),('Cantabria','https://turismodecantabria.com/'),('Castilla-La Mancha','https://www.turismocastillalamancha.es/'),('Castilla y León','https://www.turismocastillayleon.com/'),('Comunidad de Madrid','https://www.esmadrid.com/'),('Comunitat Valenciana','https://www.comunitatvalenciana.com/'),('Extremadura','https://www.turismoextremadura.com/'),('Galicia','https://www.turismo.gal/'),('La Rioja','https://lariojaturismo.com/'),('Navarra','https://www.visitnavarra.es/'),('Región de Murcia','https://www.turismoregiondemurcia.es/'),('Euskadi tourism','https://opendata.euskadi.eus/catalogo/-/agenda-turistica-de-euskadi/'),('Madeira','https://visitmadeira.com/'),('Azores','https://www.visitazores.com/'),('Catalunya tourism','https://www.catalunya.com/'),('Ceuta','https://turismodeceuta.com/'),('Melilla','https://www.melillaturismo.com/')]: add(name,url,'Candidate directory','Regional tourism entry point; exact calendar and automated reuse not verified.')
+for name,url in [('ESN Spain','https://esn-spain.org/'),('ACB','https://www.acb.com/'),('EuroLeague','https://www.euroleaguebasketball.net/euroleague/'),('MotoGP','https://www.motogp.com/'),('Formula 1','https://www.formula1.com/'),('Fira Barcelona','https://www.firabarcelona.com/'),('Sala Apolo','https://www.sala-apolo.com/'),('Razzmatazz','https://www.salarazzmatazz.com/'),('Girona Turisme','https://www.girona.cat/turisme/'),('Visit Barcelona','https://www.barcelonaturisme.com/')]: add(name,url,'Candidate directory','Manual discovery; not an authenticated or verified automated integration.')
+(root/'site/data/sources.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))

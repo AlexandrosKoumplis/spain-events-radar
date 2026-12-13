@@ -1,0 +1,332 @@
+[
+  {
+    "name": "Agenda Cultural de Catalunya",
+    "url": "https://datos.gob.es/es/catalogo/a09002970-agenda-cultural-de-catalunya-metadatos-cultural-la-localitzacions",
+    "mode": "Adapter implemented; live untested",
+    "note": "Socrata dataset rhpv-yr4f; open data. Field aliases need live verification. Attribution required."
+  },
+  {
+    "name": "Barcelona Open Data",
+    "url": "https://opendata-ajuntament.barcelona.cat/data/dataset/agenda-diaria",
+    "mode": "Adapter implemented; live untested",
+    "note": "CKAN catalogue and JSON distribution if available. Schema must be verified; errors logged."
+  },
+  {
+    "name": "Madrid Open Data",
+    "url": "https://datos.madrid.es/dataset/300107-0-agenda-actividades-eventos",
+    "mode": "Adapter implemented; live untested",
+    "note": "Official JSON distribution. Attribution required."
+  },
+  {
+    "name": "Kulturklik Euskadi",
+    "url": "https://opendata.euskadi.eus/catalogo/-/kulturklik-agenda-cultural/",
+    "mode": "Adapter implemented; live untested",
+    "note": "Official GeoJSON; field names need live verification."
+  },
+  {
+    "name": "Ticketmaster Discovery",
+    "url": "https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/",
+    "mode": "Adapter implemented; key required",
+    "note": "ES/PT, 5000 calls/day documented; respect API terms and attribution; no seat inventory claim."
+  },
+  {
+    "name": "Spain.info",
+    "url": "https://www.spain.info/es/agenda/",
+    "mode": "Editorial source",
+    "note": "Official tourism dates; no automated reuse permission established for this website."
+  },
+  {
+    "name": "Barcelona Turisme",
+    "url": "https://www.barcelonaturisme.com/",
+    "mode": "Discovery only",
+    "note": "Public agenda; API not verified."
+  },
+  {
+    "name": "Cultura Popular Barcelona",
+    "url": "https://www.barcelona.cat/culturapopular/",
+    "mode": "Discovery only",
+    "note": "Fiestas, correfocs, castellers; public API not verified."
+  },
+  {
+    "name": "Vibra",
+    "url": "https://cultura.gencat.cat/ca/apps_departament/appcultura/",
+    "mode": "Discovery only",
+    "note": "Underlying agenda open data already covered."
+  },
+  {
+    "name": "Eventbrite",
+    "url": "https://www.eventbrite.com/platform/new/api",
+    "mode": "Restricted / evaluate",
+    "note": "API exists; general cross-organizer event search not established; no adapter."
+  },
+  {
+    "name": "Fever",
+    "url": "https://feverup.com/",
+    "mode": "Discovery only",
+    "note": "Public bulk reuse API not verified."
+  },
+  {
+    "name": "DICE",
+    "url": "https://dice.fm/",
+    "mode": "Discovery only",
+    "note": "Partner access may be required; no public ingestion permission verified."
+  },
+  {
+    "name": "Resident Advisor",
+    "url": "https://ra.co/",
+    "mode": "Discovery only",
+    "note": "No authorized public bulk feed verified."
+  },
+  {
+    "name": "Shotgun",
+    "url": "https://shotgun.live/",
+    "mode": "Discovery only",
+    "note": "No public ingestion permission verified."
+  },
+  {
+    "name": "Bandsintown",
+    "url": "https://help.artists.bandsintown.com/en/articles/7053475-what-is-the-bandsintown-api",
+    "mode": "Restricted / evaluate",
+    "note": "Artist-specific API keys unless separately authorized."
+  },
+  {
+    "name": "Songkick",
+    "url": "https://www.songkick.com/developer",
+    "mode": "Restricted / evaluate",
+    "note": "Commercial/partner eligibility to verify before integration."
+  },
+  {
+    "name": "Meetup",
+    "url": "https://www.meetup.com/",
+    "mode": "Restricted / evaluate",
+    "note": "API access conditions to verify before integration."
+  },
+  {
+    "name": "Time Out Barcelona",
+    "url": "https://www.timeout.es/barcelona/es",
+    "mode": "Discovery only",
+    "note": "Editorial calendar; no automated rights verified."
+  },
+  {
+    "name": "MapaPlanes",
+    "url": "https://mapaplanes.com/",
+    "mode": "Candidate / unverified",
+    "note": "User-requested source; domain and integration not verified."
+  },
+  {
+    "name": "VisitPortugal",
+    "url": "https://www.visitportugal.com/",
+    "mode": "Editorial source",
+    "note": "Official dates; no automated collection permission established."
+  },
+  {
+    "name": "Primavera Sound",
+    "url": "https://www.primaverasound.com/en/es",
+    "mode": "Editorial source",
+    "note": "Organizer dates; monitor manually until authorized feed."
+  },
+  {
+    "name": "Sónar",
+    "url": "https://sonar.es/en/tickets",
+    "mode": "Editorial source",
+    "note": "Organizer dates; monitor manually until authorized feed."
+  },
+  {
+    "name": "Bilbao BBK Live",
+    "url": "https://bilbaobbklive.com/en/tickets-2/",
+    "mode": "Editorial source",
+    "note": "Organizer dates; monitor manually until authorized feed."
+  },
+  {
+    "name": "Portal nacional de datos abiertos",
+    "url": "https://datos.gob.es/",
+    "mode": "Discovery only",
+    "note": "Find municipal and regional licensed datasets."
+  },
+  {
+    "name": "Andalucía",
+    "url": "https://www.andalucia.org/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Aragón",
+    "url": "https://www.turismodearagon.com/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Asturias",
+    "url": "https://www.turismoasturias.es/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Illes Balears",
+    "url": "https://www.illesbalears.travel/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Canarias",
+    "url": "https://www.holaislascanarias.com/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Cantabria",
+    "url": "https://turismodecantabria.com/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Castilla-La Mancha",
+    "url": "https://www.turismocastillalamancha.es/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Castilla y León",
+    "url": "https://www.turismocastillayleon.com/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Comunidad de Madrid",
+    "url": "https://www.esmadrid.com/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Comunitat Valenciana",
+    "url": "https://www.comunitatvalenciana.com/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Extremadura",
+    "url": "https://www.turismoextremadura.com/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Galicia",
+    "url": "https://www.turismo.gal/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "La Rioja",
+    "url": "https://lariojaturismo.com/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Navarra",
+    "url": "https://www.visitnavarra.es/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Región de Murcia",
+    "url": "https://www.turismoregiondemurcia.es/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Euskadi tourism",
+    "url": "https://opendata.euskadi.eus/catalogo/-/agenda-turistica-de-euskadi/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Madeira",
+    "url": "https://visitmadeira.com/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Azores",
+    "url": "https://www.visitazores.com/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Catalunya tourism",
+    "url": "https://www.catalunya.com/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Ceuta",
+    "url": "https://turismodeceuta.com/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "Melilla",
+    "url": "https://www.melillaturismo.com/",
+    "mode": "Candidate directory",
+    "note": "Regional tourism entry point; exact calendar and automated reuse not verified."
+  },
+  {
+    "name": "ESN Spain",
+    "url": "https://esn-spain.org/",
+    "mode": "Candidate directory",
+    "note": "Manual discovery; not an authenticated or verified automated integration."
+  },
+  {
+    "name": "ACB",
+    "url": "https://www.acb.com/",
+    "mode": "Candidate directory",
+    "note": "Manual discovery; not an authenticated or verified automated integration."
+  },
+  {
+    "name": "EuroLeague",
+    "url": "https://www.euroleaguebasketball.net/euroleague/",
+    "mode": "Candidate directory",
+    "note": "Manual discovery; not an authenticated or verified automated integration."
+  },
+  {
+    "name": "MotoGP",
+    "url": "https://www.motogp.com/",
+    "mode": "Candidate directory",
+    "note": "Manual discovery; not an authenticated or verified automated integration."
+  },
+  {
+    "name": "Formula 1",
+    "url": "https://www.formula1.com/",
+    "mode": "Candidate directory",
+    "note": "Manual discovery; not an authenticated or verified automated integration."
+  },
+  {
+    "name": "Fira Barcelona",
+    "url": "https://www.firabarcelona.com/",
+    "mode": "Candidate directory",
+    "note": "Manual discovery; not an authenticated or verified automated integration."
+  },
+  {
+    "name": "Sala Apolo",
+    "url": "https://www.sala-apolo.com/",
+    "mode": "Candidate directory",
+    "note": "Manual discovery; not an authenticated or verified automated integration."
+  },
+  {
+    "name": "Razzmatazz",
+    "url": "https://www.salarazzmatazz.com/",
+    "mode": "Candidate directory",
+    "note": "Manual discovery; not an authenticated or verified automated integration."
+  },
+  {
+    "name": "Girona Turisme",
+    "url": "https://www.girona.cat/turisme/",
+    "mode": "Candidate directory",
+    "note": "Manual discovery; not an authenticated or verified automated integration."
+  },
+  {
+    "name": "Visit Barcelona",
+    "url": "https://www.barcelonaturisme.com/",
+    "mode": "Candidate directory",
+    "note": "Manual discovery; not an authenticated or verified automated integration."
+  }
+]
